@@ -1,0 +1,72 @@
+/* Top blue bar */
+.top-bar {
+  background: #0d6efd !important;
+  font-size: 14px;
+}
+
+/* Override any red backgrounds */
+.bg-danger {
+  background-color: #0d6efd !important;
+}
+
+.btn-danger {
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
+}
+
+.btn-danger:hover {
+  background-color: #0b5ed7 !important;
+  border-color: #0a58ca !important;
+}
+
+.text-danger {
+  color: #0d6efd !important;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.search-form input {
+  width: 250px;
+}
+
+.hero-banner img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Products */
+.card {
+  border: none;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 20px rgba(13, 110, 253, 0.3);
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+/* Blue accent colors */
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.text-primary {
+  color: #0d6efd !important;
+}
+
+.bg-primary {
+  background-color: #0d6efd !important;
+}
